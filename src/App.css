@@ -1,0 +1,80 @@
+:root {
+  --bg-color1: #f9fafc;
+  --bg-color2: #00c951;
+  --text-color1: #9c9aa2;
+  --text-color2: #00c951;
+  --text-color3: #ffffff;
+  --border-color1: #dcdada;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global css */
+html,
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color1);
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Login */
+.login-container {
+  border: 1px solid var(--border-color1);
+  border-radius: 12px;
+  max-width: 400px;
+  min-height: 50vh;
+  position: relative;
+  left: 50%;
+  transform: translate(-50%, 30%);
+  padding: 50px 30px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-heading {
+  font-weight: 600;
+}
+
+.login-subtitle {
+  color: var(--text-color1);
+}
+
+.login-input {
+  border: 1px solid var(--border-color1);
+  width: 100%;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-size: 1.2rem;
+  color: var(--text-color1);
+  margin-bottom: 8px;
+}
+
+.text-green-color {
+  color: var(--text-color2);
+}
+
+.align-left {
+  align-self: self-start;
+}
+
+.login-btn {
+  background-color: var(--bg-color2);
+  width: 100%;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-size: 1.2rem;
+  color: var(--text-color3);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
